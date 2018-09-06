@@ -1,4 +1,4 @@
-The default networks, in particular the LocalNet, can be constraint by GPU memory size. For example, originally sized, full-body CT images are almost certainly too large. As a rule of thumb, the network can just about squeeze 4 pairs of image volumes with sizes around 100x100x100, as one minibatch, into a GPU with 12GB GPU-memory. 
+The default networks, in particular the LocalNet, can be constrained by GPU memory size. For example, originally sized, full-body CT images are almost certainly too large. As a rule of thumb, the network can just about squeeze 4 pairs of image volumes with sizes around 100x100x100, as one minibatch, into a GPU with 12GB GPU-memory. 
 
 The good news is we are working on developing a memory efficient architecture. However, there are still a few things you can do:
 
